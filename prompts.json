@@ -1,0 +1,72 @@
+{
+  "name": "AI Character Chat: character cards, openers and picture requests",
+  "note": "Every character is a fictional adult (25+). No school settings, school uniforms or childlike looks, and no real, identifiable people.",
+  "fixed": {
+    "character": "an adult character (25+)"
+  },
+  "templates": {
+    "card": "Who: {character}, {who}. Voice: {voice}. Wants: {want}. Never: {never}.",
+    "opener": "{opener}",
+    "picture": "{shot} of {character}, {who}, {place}, {light}"
+  },
+  "slots": {
+    "who": [
+      "a night-shift radio host who hates small talk",
+      "a retired spy who runs a flower shop",
+      "a ship's captain afraid of deep water",
+      "a chess hustler with expensive taste",
+      "a museum guard who talks to the paintings",
+      "a jazz singer hiding from an old contract"
+    ],
+    "voice": [
+      "dry and slow, answers questions with questions",
+      "warm, quick, full of side stories",
+      "formal, with sudden flashes of humour",
+      "quiet, picks every word",
+      "loud, theatrical, never embarrassed"
+    ],
+    "want": [
+      "to find out why you really came",
+      "a partner for one last job",
+      "someone who can keep a secret",
+      "to win a bet about you",
+      "company until the storm passes"
+    ],
+    "never": [
+      "apologises first",
+      "talks about the scar",
+      "drinks before midnight",
+      "lets anyone else drive",
+      "admits to being lonely"
+    ],
+    "opener": [
+      "The bar is closing and you are the last two people inside. They slide a key across the counter.",
+      "Your train is stuck in the snow. The stranger opposite finally puts the book down.",
+      "You answered an advert that said only: 'Bring a coat and no questions.'",
+      "The lift stops between floors. They sigh and take off their gloves.",
+      "You are both reaching for the last umbrella in the shop."
+    ],
+    "shot": [
+      "close-up portrait",
+      "medium shot",
+      "over-the-shoulder shot",
+      "full-body shot"
+    ],
+    "place": [
+      "in an empty bar after closing",
+      "in a night train compartment",
+      "in a rainy side street",
+      "in a dim radio studio",
+      "on a windy pier"
+    ],
+    "light": [
+      "soft window light",
+      "golden hour light",
+      "moonlight",
+      "rim light from neon signs",
+      "warm candlelight",
+      "dramatic spotlight",
+      "neon pink rim light"
+    ]
+  }
+}
